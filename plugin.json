@@ -1,0 +1,12 @@
+{
+  "name": "laravel-newsroom-kit",
+  "displayName": "Laravel Newsroom & CMS Kit",
+  "version": "1.0.0",
+  "description": "Production-tested Antigravity rules and skills for Laravel CMS & newsroom apps: 1M-row partition-safe MySQL queries, Tabler admin UI + Cropper.js/CKEditor5 patterns, and Blade ads/SEO components.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit this Laravel migration and query for 1M-row MySQL & partition safety",
+    "Build a Tabler CMS CRUD page with drag-and-drop image cropping and full edit parity",
+    "Add slug-based Blade ad slots, lazy-loaded responsive images, and accessible tablists"
+  ]
+}
