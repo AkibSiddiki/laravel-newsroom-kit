@@ -12,6 +12,11 @@ A public Antigravity plugin providing production-tested **rules** and **skills**
 
 ## Installation
 
+### Via skills.sh CLI
+```bash
+npx skills add AkibSiddiki/laravel-newsroom-kit
+```
+
 ### Via Antigravity CLI
 ```bash
 agy plugin install https://github.com/AkibSiddiki/laravel-newsroom-kit
