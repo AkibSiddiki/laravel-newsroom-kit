@@ -2,6 +2,8 @@
   "name": "laravel-newsroom-kit",
   "displayName": "Laravel Newsroom & CMS Kit",
   "version": "1.0.0",
+  "author": "Akib Siddiki",
+  "repository": "https://github.com/AkibSiddiki/laravel-newsroom-kit",
   "description": "Production-tested Antigravity rules and skills for Laravel CMS & newsroom apps: 1M-row partition-safe MySQL queries, Tabler admin UI + Cropper.js/CKEditor5 patterns, and Blade ads/SEO components.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
